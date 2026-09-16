@@ -1,4 +1,4 @@
-# OROSCORP
+<img width="2468" height="1067" alt="Captura de Tela 2026-09-16 às 16 19 27" src="https://github.com/user-attachments/assets/e54f7bf1-c38e-4035-ad07-1dd69460190e" />
 
 Bem-vindo ao hub de desenvolvimento! Este não é apenas um repositório de código, mas o ecossistema onde será armazenado todos os links sobre o TCC
 
@@ -19,7 +19,7 @@ Bem-vindo ao hub de desenvolvimento! Este não é apenas um repositório de cód
 | Desenvolvedor | Cargo | GitHub | LinkedIn | 
 | ------------- | ----- | ------------- | -------- |
 | Matheus Lucas | Dev. Full Stack | [GITHUB](https://github.com/suehtam6) | [LINKEDIN](https://www.linkedin.com/in/matheus-lucas-5164ba31a/?skipRedirect=true) |
-| Nathan Luna | Dev. Full Stack | [GITHUB](https://github.com/NathanLuna15)| | [LINKEDIN](https://www.linkedin.com/in/nathan-proen%C3%A7a-de-luna-bb714a325/) |
-| João Pedro | Dev. Front-End | [GITHUB](https://github.com/eojotta) |[LINKEDIN]() |
-| Kaique Carvalho | Dev. Mobile | [GITHUB](https://github.com/Erymanthusn)| [LINKEDIN]()|
-| Estephano | Dev. Sla | [GITHUB](https://github.com/EstephanoBorovicz) |   [LINKEDIN]()|
+| Nathan Luna | Dev. Full Stack | [GITHUB](https://github.com/NathanLuna15)| [LINKEDIN](https://www.linkedin.com/in/nathan-proen%C3%A7a-de-luna-bb714a325/) |
+| João Pedro | Dev. Front-End | [GITHUB](https://github.com/eojotta) |[LINKEDIN](https://www.linkedin.com/in/jo%C3%A3o-pedro-dos-santos-romualdo-9b85b8354/) |
+| Kaique Carvalho | Dev. Mobile | [GITHUB](https://github.com/Erymanthusn)| [LINKEDIN](https://www.linkedin.com/in/kaique-carvalho-costa-182012340/)|
+| Estephano | Dev. Sla | [GITHUB](https://github.com/EstephanoBorovicz) |   [LINKEDIN](https://www.linkedin.com/in/estephano-borovicz/)|
