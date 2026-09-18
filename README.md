@@ -6,10 +6,11 @@ Bem-vindo ao hub de desenvolvimento! Este não é apenas um repositório de cód
 
 ### Links
 
-* Repositório [Front-end](https://github.com/suehtam6/FRONT-END--OROSCORP)
+* Repositório [Front-end ADM](https://github.com/suehtam6/FRONT-END--OROSCORP)
 * Repositório [Back-end](https://github.com/suehtam6/BACK-END--OROSCORP)
 * Link do [Figma](https://www.figma.com/design/EGnmcjKFmQm2fOeWDJ5dW4/TCC?node-id=0-1&p=f&t=g5X4KN9EptEwbwLU-0)
 * Link do [Miro](https://miro.com/app/board/uXjVG4PFCBs=/?share_link_id=726563202621)
+* Link do [Banco de Dados](https://drive.google.com/drive/folders/1G2IK0pSDc8vQOc9HWo3EVIykS-iKaFxx?usp=sharing)
 
 ---
 
