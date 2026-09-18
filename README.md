@@ -8,6 +8,8 @@ Bem-vindo ao hub de desenvolvimento! Este não é apenas um repositório de cód
 
 * Repositório [Front-end ADM](https://github.com/suehtam6/FRONT-END--OROSCORP)
 * Repositório [Front-end GESTOR](https://github.com/suehtam6/OROSCORP-FrontEnd-GESTOR)
+* Repositório [Mobile ADM](https://github.com/suehtam6/OROSCORP---MOBILE)
+* RepositórIo [Mobile GESTOR](https://github.com/suehtam6/OROSCORP-MOBILE-GESTOR)
 * Repositório [Back-end](https://github.com/suehtam6/BACK-END--OROSCORP)
 * Link do [Figma](https://www.figma.com/design/EGnmcjKFmQm2fOeWDJ5dW4/TCC?node-id=0-1&p=f&t=g5X4KN9EptEwbwLU-0)
 * Link do [Miro](https://miro.com/app/board/uXjVG4PFCBs=/?share_link_id=726563202621)
