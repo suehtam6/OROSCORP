@@ -26,12 +26,12 @@ Bem-vindo ao hub de desenvolvimento! Este não é apenas um repositório de cód
 | Nathan Luna | Dev. Full Stack | [GITHUB](https://github.com/NathanLuna15)| [LINKEDIN](https://www.linkedin.com/in/nathan-proen%C3%A7a-de-luna-bb714a325/) | Dev. Junior |
 | João Pedro | Dev. Front-End | [GITHUB](https://github.com/eojotta) |[LINKEDIN](https://www.linkedin.com/in/jo%C3%A3o-pedro-dos-santos-romualdo-9b85b8354/) | Dev. Junior |
 | Kaique Carvalho | Dev. Mobile | [GITHUB](https://github.com/Erymanthusn)| [LINKEDIN](https://www.linkedin.com/in/kaique-carvalho-costa-182012340/)| Dev. Junior |
-| Estephano | Dev. Sla | [GITHUB](https://github.com/EstephanoBorovicz) |   [LINKEDIN](https://www.linkedin.com/in/estephano-borovicz/)| Dev. Junior |
+| Estephano | Dev. Full Stack | [GITHUB](https://github.com/EstephanoBorovicz) |   [LINKEDIN](https://www.linkedin.com/in/estephano-borovicz/)| Dev. Junior |
 
 
 ---
 
-### Stakeholder
+### Stakeholders
 
 | EMPRESA | NOME |
 |-------- | ---- |
