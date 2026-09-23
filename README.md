@@ -1,6 +1,6 @@
 <img width="2468" height="1067" alt="Captura de Tela 2026-09-16 às 16 19 27" src="https://github.com/user-attachments/assets/e54f7bf1-c38e-4035-ad07-1dd69460190e" />
 
-Bem-vindo ao hub de desenvolvimento! Este não é apenas um repositório de código, mas o ecossistema onde será armazenado todos os links sobre o TCC
+Bem-vindo ao hub de desenvolvimento! Este não é apenas um repositório de código, mas um ecossistema onde serão armazenados todos os links dos repositórios do nosso TCC
 
 ---
 
