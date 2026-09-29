@@ -6,14 +6,19 @@ Bem-vindo ao hub de desenvolvimento! Este não é apenas um repositório de cód
 
 ### Links
 
-* Repositório [Front-end ADM](https://github.com/suehtam6/FRONT-END--OROSCORP)
-* Repositório [Front-end GESTOR](https://github.com/suehtam6/OROSCORP-FrontEnd-GESTOR)
-* Repositório [Mobile ADM](https://github.com/suehtam6/OROSCORP---MOBILE)
-* RepositórIo [Mobile GESTOR](https://github.com/suehtam6/OROSCORP-MOBILE-GESTOR)
-* Repositório [Back-end](https://github.com/suehtam6/BACK-END--OROSCORP)
-* Link do [Figma](https://www.figma.com/design/EGnmcjKFmQm2fOeWDJ5dW4/TCC?node-id=0-1&p=f&t=g5X4KN9EptEwbwLU-0)
-* Link do [Miro](https://miro.com/app/board/uXjVG4PFCBs=/?share_link_id=726563202621)
-* Link do [Banco de Dados](https://drive.google.com/drive/folders/1G2IK0pSDc8vQOc9HWo3EVIykS-iKaFxx?usp=sharing)
+
+| ARQUIVO | LINK | 
+| ------------- | ----- | 
+| FRONT-END ADM | [LINK](https://github.com/suehtam6/FRONT-END--OROSCORP) |
+| FRONT-END GESTOR | [LINK](https://github.com/suehtam6/OROSCORP-FrontEnd-GESTOR) |
+| MOBILE ADM | [LINK](https://github.com/suehtam6/OROSCORP---MOBILE) |
+| MOBILE GESTOR | [LINK](https://github.com/suehtam6/OROSCORP-MOBILE-GESTOR) |
+| BACK-END | [LINK](https://github.com/suehtam6/BACK-END--OROSCORP)|
+| BANCO DE DADOS | [LINK](https://drive.google.com/drive/folders/1G2IK0pSDc8vQOc9HWo3EVIykS-iKaFxx?usp=sharing) | 
+| REQUISITOS | .... |
+| TESTE DE SOFTWARE | [LINK](https://drive.google.com/drive/folders/1VQLjzlBqm_VVNy0v2Jv4dArvqyIKiYN-)
+| FIGMA | [LINK](https://www.figma.com/design/EGnmcjKFmQm2fOeWDJ5dW4/TCC?node-id=0-1&p=f&t=g5X4KN9EptEwbwLU-0) | 
+| MIRO | [LINK](https://miro.com/app/board/uXjVG4PFCBs=/?share_link_id=726563202621)|
 
 ---
 
