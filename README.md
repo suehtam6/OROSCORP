@@ -19,6 +19,7 @@ Bem-vindo ao hub de desenvolvimento! Este não é apenas um repositório de cód
 | TESTE DE SOFTWARE | [LINK](https://drive.google.com/drive/folders/1VQLjzlBqm_VVNy0v2Jv4dArvqyIKiYN-)
 | FIGMA | [LINK](https://www.figma.com/design/EGnmcjKFmQm2fOeWDJ5dW4/TCC?node-id=0-1&p=f&t=g5X4KN9EptEwbwLU-0) | 
 | MIRO | [LINK](https://miro.com/app/board/uXjVG4PFCBs=/?share_link_id=726563202621)|
+| IA TREINADA | [LINK](https://drive.google.com/drive/folders/1Ds_iASo10d7od2Rzd1R-oc0hmX9xJDu0)|
 
 ---
 
