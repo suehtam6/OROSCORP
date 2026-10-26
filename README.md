@@ -11,8 +11,8 @@ Bem-vindo ao hub de desenvolvimento! Este não é apenas um repositório de cód
 | ------------- | ----- | 
 | FRONT-END ADM | [LINK](https://github.com/suehtam6/FRONT-END--OROSCORP) |
 | FRONT-END GESTOR | [LINK](https://github.com/suehtam6/OROSCORP-FrontEnd-GESTOR) |
-| MOBILE ADM | [LINK](https://github.com/suehtam6/OROSCORP---MOBILE) |
-| MOBILE GESTOR | [LINK](https://github.com/suehtam6/OROSCORP-MOBILE-GESTOR) |
+| MOBILE ADM | INDISPONIVEL NO MOMENTO |
+| MOBILE GESTOR| INDISPONIVEL NO MOMENTO |
 | BACK-END | [LINK](https://github.com/suehtam6/BACK-END--OROSCORP)|
 | BANCO DE DADOS | [LINK](https://drive.google.com/drive/folders/1G2IK0pSDc8vQOc9HWo3EVIykS-iKaFxx?usp=sharing) | 
 | REQUISITOS | [LINK](https://drive.google.com/drive/folders/1U9tU7B4aOBumA4_IgHb4xbiAu335aiTl?hl=pt-br) |
