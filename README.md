@@ -18,6 +18,7 @@ Bem-vindo ao **Hub Central** do projeto OROSCORP. Este repositório atua como o 
 
 ## 📑 Índice
 - [Sobre o Projeto](#-sobre-o-projeto)
+- [Demonstração](#-demonstração)
 - [Arquitetura e Ecossistema](#-arquitetura-e-ecossistema)
   - [Códigos-Fonte](#-códigos-fonte-repositórios)
   - [Documentação e Banco de Dados](#-documentação-e-banco-de-dados)
@@ -32,6 +33,17 @@ O **OROSCORP** é um software inovador de segurança do trabalho que utiliza Int
 
 Em caso de inconformidade na utilização, a plataforma gera automaticamente uma ocorrência e emite alertas imediatos para os gestores e responsáveis. O objetivo principal é mitigar riscos, otimizar a fiscalização e garantir um ambiente de trabalho mais seguro e em conformidade com as normas regulamentadoras.
 
+---
+
+## 🎬 PITCH
+
+<div align="center">
+  <a href="https://www.youtube.com/shorts/dOzd8_zzeV8" target="_blank">
+    <img src="https://img.youtube.com/vi/dOzd8_zzeV8/maxresdefault.jpg" alt="Assistir demonstração do OROSCORP" width="320" />
+  </a>
+  <br/>
+  <sub>▶️ Clique na imagem para assistir ao pitch no YouTube</sub>
+</div>
 
 ---
 
