@@ -38,7 +38,7 @@ Em caso de inconformidade na utilização, a plataforma gera automaticamente uma
 ## 🎬 PITCH
 
 <div align="center">
-  <a href="https://www.youtube.com/shorts/dOzd8_zzeV8" target="_blank">
+  <a href="https://youtube.com/shorts/FEbL5o1jPJQ" target="_blank">
     <img src="https://img.youtube.com/vi/dOzd8_zzeV8/maxresdefault.jpg" alt="Assistir demonstração do OROSCORP" width="320" />
   </a>
   <br/>
